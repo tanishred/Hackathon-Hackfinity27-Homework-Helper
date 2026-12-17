@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+#question {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  margin: 12px auto;
+  padding: 14px 18px;
+  font-size: 16px;
+  color: #f8fafc;
+  background: #1e293b;
+  border: 1px solid #475569;
+  border-radius: 14px; /* Rounded edges */
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+#question:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+
+#button {
+  display: block;
+  margin: 12px auto;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+  background: #3b82f6;
+  border: none;
+  border-radius: 999px; /* Pill-shaped rounded button (use 14px to match the input) */
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+#button:hover {
+  background: #2563eb;
+  transform: translateY(-1px);
+}
+
+#button:active {
+  transform: translateY(0);
+}
+
+a {
+  color: #60a5fa; /* Bright sky blue so it stands out on dark background */
+  text-decoration: none;
+  font-weight: 500;
+  margin-top: 12px;
+  display: inline-block;
+}
+
+a:hover {
+  color: #93c5fd;
+  text-decoration: underline;
+}

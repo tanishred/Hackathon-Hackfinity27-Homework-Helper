@@ -1,0 +1,138 @@
+#Math {
+    border: 2px solid hsl(221, 83%, 53%);
+    background-color: hsl(221, 82%, 59%);
+    flex-direction: column;
+    border-radius: 10px;       
+    padding: 20px; 
+}
+
+#English {
+    border: 2px solid #DC2626;
+    background-color: #e93939;
+    flex-direction: column;
+    border-radius: 10px;       
+    padding: 20px; 
+}
+
+#Science {
+    border: 2px solid #059669;
+    background-color: #19bb88;
+    flex-direction: column;
+    border-radius: 10px;       
+    padding: 20px; 
+}
+
+#Social {
+    border: 2px solid #D97706;
+    background-color: #e9912d;
+    flex-direction: column;
+    border-radius: 10px;       
+    padding: 20px; 
+}
+
+#Computers {
+    border: 2px solid #7C3AED;
+    background-color: #8d57eb;
+    flex-direction: column;
+    border-radius: 10px;       
+    padding: 20px; 
+}
+
+#Math:hover {
+    background-color: hsl(221, 68%, 46%);
+    transition: scale(1.03);
+}
+ 
+#Science:hover {
+    background-color: #17ac7d;
+    transition: scale(1.03);
+}
+
+#English:hover {
+    background-color: #d33333;
+    transition: scale(1.03);
+}
+
+#Social:hover {
+    background-color: #ce8028;
+    transition: scale(1.03);
+}
+
+#Computers:hover {
+    background-color: #7749c7;
+    transition: scale(1.03);
+}
+
+#Title {
+    font-weight: bolder;
+}
+
+#Button {
+    background-color: aqua;
+    display: inline-block;     
+    margin-top: 12px;          
+    padding: 8px 18px;           
+    color: #ffffff;            
+    text-decoration: none;    
+    border-radius: 6px; 
+}
+
+#Button1 {
+    background-color: #fa0000;
+    display: inline-block;     
+    margin-top: 12px;          
+    padding: 8px 18px;           
+    color: #ffffff;            
+    text-decoration: none;    
+    border-radius: 6px; 
+}
+
+#Button2 {
+    background-color: #00f7a8;
+    display: inline-block;     
+    margin-top: 12px;          
+    padding: 8px 18px;           
+    color: #ffffff;            
+    text-decoration: none;    
+    border-radius: 6px; 
+}
+
+#Button3 {
+    background-color: #ff8800;
+    display: inline-block;     
+    margin-top: 12px;          
+    padding: 8px 18px;           
+    color: #ffffff;            
+    text-decoration: none;    
+    border-radius: 6px; 
+}
+
+#Button4 {
+    background-color: #6c37c9;
+    display: inline-block;     
+    margin-top: 12px;          
+    padding: 8px 18px;           
+    color: #ffffff;            
+    text-decoration: none;    
+    border-radius: 6px; 
+}
+
+#Cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start; 
+    gap: 16px;                   
+    margin: 20px;  
+}              
+
+.card {
+    width: 240px;                
+    color: white;                
+    font-family: Arial, sans-serif;
+}
+
+.card-btn :hover {
+    transition: scale(1.03);
+}
+
+

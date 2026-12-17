@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homework Helper (Mathematics)</title>
+        <script defer src="https://jsdelivr.net"></script>
+    <script id="MathJax-script" async src="https://jsdelivr.net"></script>
+     <link rel="stylesheet" href="../CSS's/styles_English.css">
+</head>
+<body>
+    <input id="question" placeholder="Type your question...">
+    <button onclick="ask()" id="button">Explain</button>
+    <div id="answer"></div>
+    <a href="Home.html">Back</a>
+
+    <script>
+    async function ask() {
+      const q = document.getElementById("question").value;
+      const answerEl = document.getElementById("answer");
+      answerEl.innerText = "Thinking...";
+
+      try {
+        // Put your API key inside the quotes below:
+        const apiKey = "PASTE_YOUR_KEY_HERE";
+        const baseUrl = "https://" + "gen." + "pollinations.ai" + "/text/";
+        const url = baseUrl + encodeURIComponent(q) + "?key=" + apiKey;
+        const Fullquestion = "Answer the question" + q;
+
+
+        const res = await fetch(url);
+        if (!res.ok) {
+          throw new Error("Server replied with status " + res.status);
+        }
+        const rawText = await res.text();
+
+        const mathBlocks = [];
+        const protectedText = rawText.replace(/(\\\[[\s\S]*?\\\]|\\\([\s\S]*?\\\)|\$\$[\s\S]*?\$\$|\$[^\n$]+?\$)/g, (match) => {
+          mathBlocks.push(match);
+          return `@@MATH_${mathBlocks.length - 1}@@`;
+        });
+
+        let html = window.marked ? marked.parse(protectedText) : protectedText;
+        html = html.replace(/@@MATH_(\d+)@@/g, (_, index) => mathBlocks[index]);
+        answerEl.innerHTML = html;
+
+        if (window.MathJax && window.MathJax.typesetPromise) {
+          await MathJax.typesetPromise([answerEl]);
+        }
+      } catch (err) {
+        answerEl.innerText = "Something went wrong: " + err.message;
+      }
+    }
+    </script>
+</body>
+</html>
