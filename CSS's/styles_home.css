@@ -2,6 +2,10 @@ body {
     background-color: #0f172a;
 }
 
+#Page_title {
+    color: white;
+}
+
 #Math {
     border: 2px solid hsl(221, 83%, 53%);
     background-color: hsl(221, 82%, 59%);
